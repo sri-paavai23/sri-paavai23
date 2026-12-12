@@ -1,6 +1,14 @@
 
 <div align="center">
 
+<div align="center">
+  <img src="./assets/profile-photo.webp"
+       width="180"
+       alt="Srinivasan V"
+  />
+</div>
+
+
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,100:7C3AED&height=180&section=header&text=Srinivasan%20V&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Aspiring%20AI%20Engineer%20%7C%20Software%20Developer&descAlignY=60&descSize=17" width="100%" />
 
 <a href="https://github.com/sri-paavai">
