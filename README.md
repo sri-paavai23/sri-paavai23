@@ -2,7 +2,7 @@
 <div align="center">
 
 <div align="center">
-  <img src="./assets/profile-photo.webp"
+  <img src="C:\Users\sv994\OneDrive\Pictures\Screenshots\Screenshot 2026-12-09 165534.png"
        width="180"
        alt="Srinivasan V"
   />
